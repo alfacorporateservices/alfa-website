@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALFA Corporate Services | Business, HR & Visa Services</title>
+<meta name="description" content="ALFA Corporate Services provides business services, AXS visa portal management, HR consulting and process audit services in the UAE.">
+
+<style>
+:root {
+  --navy: #082C50;
+  --teal: #078A9E;
+  --gold: #F5A623;
+  --white: #FFFFFF;
+  --light: #F4F8FA;
+  --text: #263747;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  background: white;
+  padding: 18px 0;
+  border-bottom: 1px solid #e7edf0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--navy);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.logo span { color: var(--teal); }
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--teal);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--navy);
+  margin-left: 22px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover { color: var(--teal); }
+
+.hero {
+  background: linear-gradient(120deg, #082C50, #075B78);
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.hero .tag {
+  color: #FFC45C;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.2;
+  margin: 22px auto;
+  max-width: 850px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  color: #E1EDF3;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 27px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 6px;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
+
+section { padding: 75px 0; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #657787;
+}
+
+.about {
+  background: var(--light);
+  text-align: center;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-content p { margin-top: 15px; }
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  padding: 32px;
+  border-radius: 10px;
+  background: white;
+  border: 1px solid #e3ebef;
+  box-shadow: 0 5px 20px rgba(8,44,80,0.06);
+  border-top: 4px solid var(--teal);
+}
+
+.service-card .number {
+  color: var(--gold);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  margin: 12px 0;
+  font-size: 22px;
+}
+
+.service-card ul {
+  padding-left: 20px;
+  margin-top: 15px;
+}
+
+.service-card li { margin: 8px 0; }
+
+.why {
+  background: var(--light);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.feature {
+  padding: 25px 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.feature h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.feature .symbol {
+  font-size: 30px;
+  color: var(--teal);
+}
+
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  color: #DFEAF0;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #061F38;
+  color: #D4E0E8;
+  text-align: center;
+  padding: 24px 10px;
+  font-size: 13px;
+}
+
+@media(max-width: 700px) {
+  nav { justify-content: center; }
+  nav a { margin: 0 8px; font-size: 12px; }
+  .hero { padding: 70px 0; }
+  .services-grid, .features { grid-template-columns: 1fr; }
+  section { padding: 55px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        ALFA<span>.</span>
+        <small>CORPORATE SERVICES</small>
+      </div>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Our Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="tag">Your Trusted UAE Business Support Partner</div>
+    <h1>Business, HR & Visa Services</h1>
+    <p>
+      Professional assistance and practical solutions
+      for businesses, employers and individuals in the UAE.
+    </p>
+    <a href="#services" class="btn btn-gold">Explore Our Services</a>
+    <a href="#contact" class="btn btn-outline">Contact Us</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-content">
+    <div class="section-title">
+      <h2>About ALFA</h2>
+      <p>Your partner in business support and consultancy.</p>
+    </div>
+    <p>
+      ALFA Corporate Services is focused on providing
+      business support, visa portal management, HR consulting
+      and process audit services in the UAE.
+    </p>
+    <p>
+      We aim to make business processes simpler through
+      professional guidance, responsive service and
+      practical support.
+    </p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Professional support tailored to your requirements.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="number">01</div>
+        <h3>Business Services</h3>
+        <p>Administrative and portal management assistance.</p>
+        <ul>
+          <li>AXS Visa Portal Management under DDA</li>
+          <li>Portal and E-Services Assistance</li>
+          <li>Business Process Support</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="number">02</div>
+        <h3>Consultancy</h3>
+        <p>Helping businesses improve their internal processes.</p>
+        <ul>
+          <li>HR Consulting</li>
+          <li>Process Audit</li>
+          <li>HR Process and Documentation Support</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Choose ALFA?</h2>
+      <p>Committed to professional and reliable service.</p>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="symbol">✦</div>
+        <h3>Professional Guidance</h3>
+        <p>Practical support for your business requirements.</p>
+      </div>
+
+      <div class="feature">
+        <div class="symbol">✓</div>
+        <h3>Reliable Assistance</h3>
+        <p>Responsive and organised service delivery.</p>
+      </div>
+
+      <div class="feature">
+        <div class="symbol">◆</div>
+        <h3>Customer Focus</h3>
+        <p>Solutions designed around your requirements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Let's Work Together</h2>
+    <p>
+      Have a business or consultancy requirement?
+      Get in touch with ALFA Corporate Services.
+    </p>
+    <a href="mailto:YOUR_EMAIL_HERE" class="btn btn-gold">
+      Email Us
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>ALFA Corporate Services | Dubai, UAE</p>
+  <p>Business, HR & Visa Services</p>
+  <p>© 2026 ALFA Corporate Services. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
